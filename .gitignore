@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Media files and directories
+*.mp4
+*.ts
+*.m3u8
+*.avi
+*.mkv
+*.mov
+segments/
+work/
+demo/
+
+# Logs
+*.log
